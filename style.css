@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: system-ui;
+  color: white;
+  background: black;
+}
+
+/* BACKGROUND */
+.bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b");
+  background-size: cover;
+  filter: brightness(0.25);
+  z-index: -1;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 30px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* NAV */
+nav {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #10a37f;
+  color: white;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+  padding: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* NOTES */
+textarea {
+  width: 100%;
+  height: 120px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #111;
+  color: white;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px;
+}
+
+.links a {
+  display: inline-block;
+  margin: 6px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+.legal-links {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.legal-links button {
+  background: #222;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
